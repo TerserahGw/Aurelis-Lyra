@@ -105,9 +105,15 @@ def main():
         for name in names:
             verify_file(download(SOURCE, tag, name, directory), expected[name])
         metadata = get_metadata(tag).decode("utf-8").replace(SOURCE, DEST)
+        # Keep the public catalogue consistent with dependency-free Android mods.
+        # The source package retains its own compatibility checks.
+        metadata = re.sub(r'(?m)^"github\.com/LiteLDev/minecraft"\s*=\s*[^\n]*\n', "", metadata)
+        metadata = re.sub(r'(?m)^\[variants\.""\.deps\][ \t]*\n(?:[ \t]*\n)*(?=\[|\Z)', "", metadata)
         doc = tomllib.loads(metadata)
         entry, = doc["variants"][""]
         asset, = entry["assets"]
+        if "github.com/LiteLDev/minecraft" in entry.get("deps", {}):
+            raise RuntimeError("Public catalogue must not declare Minecraft dependency")
         if not (doc["format"] == 4 and doc["id"] == f"github.com/{DEST}" and
                 doc["version"] == version and entry["side"] == "client" and
                 entry["platform"] == "android-arm64" and asset["type"] == "mcmod"):
