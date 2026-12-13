@@ -1,0 +1,28 @@
+name: Publish Stable distribution
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-stable.yml'
+      - 'scripts/publish_stable.py'
+  schedule:
+    - cron: '37 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: stable-distribution
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify and mirror approved Stable release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/publish_stable.py
