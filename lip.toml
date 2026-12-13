@@ -4,7 +4,7 @@ version = "1.9.3"
 
 [info]
 name = "Aurelis Lyra"
-description = "Embedded music player, synchronized 3D lyrics, immersive ambient visuals and experimental cinematic camera for Minecraft Bedrock on LeviLauncher Android and the LeviMC Android package ecosystem."
+description = "An immersive music experience for Minecraft Bedrock featuring an integrated music player, synchronized 3D lyrics, ambient visuals, and cinematic camera effects."
 tags = ["utility", "visual", "audio", "music", "immersive", "hud", "cinematic"]
 logo = "https://raw.githubusercontent.com/TerserahGw/Aurelis-Lyra/v{{version}}/assets/icon.jpg"
 
