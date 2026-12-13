@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 import subprocess
 import tempfile
+import time
 import tomllib
 
 SOURCE = "TerserahGw/levimusic-android"
@@ -19,6 +20,20 @@ def api(path):
 
 def releases(repo):
     return api(f"repos/{repo}/releases?per_page=100")
+
+def wait_release(tag, release_id=None):
+    for attempt in range(8):
+        if release_id is not None:
+            try:
+                return api(f"repos/{DEST}/releases/{release_id}")
+            except subprocess.CalledProcessError:
+                pass
+        else:
+            match = next((r for r in releases(DEST) if r["tag_name"] == tag), None)
+            if match is not None:
+                return match
+        time.sleep(2 ** min(attempt, 4))
+    raise RuntimeError(f"Release {tag} was not visible after creation")
 
 def version_key(tag):
     if re.fullmatch(r"v[0-9]+\.[0-9]+\.[0-9]+", tag):
@@ -121,7 +136,7 @@ def main():
             run("gh", "release", "create", tag, "--repo", DEST, "--draft",
                 "--target", sha, "--title", f"Aurelis Lyra {version} Stable",
                 "--notes-file", str(ROOT / f"release-notes/{tag}.md"))
-            dst = next(r for r in releases(DEST) if r["tag_name"] == tag)
+            dst = wait_release(tag)
         elif dst["target_commitish"] != sha:
             # A previous run may already have prepared an immutable release commit.
             # Confirm that its metadata is identical before resuming the draft.
@@ -136,7 +151,7 @@ def main():
                     raise RuntimeError(f"Refusing to overwrite existing asset: {name}")
             else:
                 run("gh", "release", "upload", tag, str(directory / name), "--repo", DEST)
-        dst = next(r for r in releases(DEST) if r["tag_name"] == tag)
+        dst = wait_release(tag, dst["id"])
         verify_remote(dst)
         run("gh", "release", "edit", tag, "--repo", DEST, "--draft=false", "--latest")
         verify_remote(api(f"repos/{DEST}/releases/tags/{tag}"))
