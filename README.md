@@ -2,8 +2,6 @@
 
 **Music beyond the game.**
 
-> **Release notice:** 1.9.4 has been withdrawn due to an issue. Please use [1.9.3 Stable](https://github.com/TerserahGw/Aurelis-Lyra/releases/tag/v1.9.3) until a corrected build is available.
-
 Bring music to your Minecraft Bedrock world with an integrated player, synchronized 3D lyrics, immersive sound and music-reactive visuals. Built for Android ARM64, with no separate companion app.
 
 [**Download the latest Stable release**](https://github.com/TerserahGw/Aurelis-Lyra/releases/latest) · [Release notes](https://github.com/TerserahGw/Aurelis-Lyra/releases) · [Source code](https://github.com/TerserahGw/levimusic-android)
@@ -17,6 +15,16 @@ Bring music to your Minecraft Bedrock world with an integrated player, synchroni
 - **Personalization:** Classic and Modern interfaces, visual presets and adaptive performance.
 
 See the [feature guide](https://github.com/TerserahGw/levimusic-android/blob/main/FEATURES.md) for details and the release notes for version-specific changes.
+
+## 1.9.4 — Cosmos Update
+
+- Realistic Aurora with layered, music-reactive curtains and extensive customization; Classic Aurora remains available.
+- Astronomical Sky, constellations and optional Milky Way, with adjustable observer coordinates and sky time.
+- Reworked world-space meteors and Deep Space visuals.
+- Eight 3D Lyrics placement styles, live 25–400% Universal and Per Camera size controls, and simpler settings.
+- Improved visual stability, rendering consistency and performance. Cinematic AFK View retains independent controls.
+
+[Full 1.9.4 release notes](https://github.com/TerserahGw/levimusic-android/releases/tag/v1.9.4)
 
 ## Get started
 

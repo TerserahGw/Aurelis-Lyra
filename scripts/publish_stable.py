@@ -70,8 +70,13 @@ def main():
     src = api(f"repos/{SOURCE}/releases/latest")
     tag = src["tag_name"]
     if tag == "v1.9.4":
-        print("v1.9.4 is withdrawn; refusing to mirror it")
-        return
+        # Only mirror the corrected, user-approved 1.9.4 build.
+        approved = {
+            "Aurelis-Lyra-1.9.4-arm64-v8a.levipack": "sha256:082c98abf2364c4b142cb7a275d02865f22b8daf0f568b10f60f9b6c9fe1b400",
+            "Aurelis-Lyra-1.9.4-arm64-v8a.mcmod": "sha256:02678944a5b32ce418bed1232ec546305905fb58a12df47721a903b17b9933f4",
+        }
+        if any(assets_by_name(src).get(name, {}).get("digest") != digest for name, digest in approved.items()):
+            raise RuntimeError("Unapproved 1.9.4 package; refusing to mirror")
     key = version_key(tag)
     if src["draft"] or src["prerelease"] or key is None:
         raise RuntimeError("Latest source release is not Stable")
