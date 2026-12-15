@@ -1,21 +1,36 @@
 # Aurelis Lyra
 
-Official Stable downloads for Aurelis Lyra (formerly LeviMusic), a client-side music and visual mod for Minecraft Bedrock on Android ARM64.
+**Music beyond the game.**
 
-[Download the latest Stable release](https://github.com/TerserahGw/Aurelis-Lyra/releases/latest) · [Source code and development](https://github.com/TerserahGw/levimusic-android) · [Previous releases](https://github.com/TerserahGw/levimusic-android/releases)
+Bring music to your Minecraft Bedrock world with an integrated player, synchronized 3D lyrics, immersive sound and music-reactive visuals. Built for Android ARM64, with no separate companion app.
 
-## Features
-- Embedded music player, synchronized lyrics, 3D lyrics and Capsule HUD.
-- Music-reactive ambient environment, aurora, sky effects and visualizers.
-- Experimental music-aware Cinematic AFK View (Minecraft 1.26.70.3 only; off by default).
-- Classic and Modern UI, visual presets and adaptive performance.
+[**Download the latest Stable release**](https://github.com/TerserahGw/Aurelis-Lyra/releases/latest) · [Release notes](https://github.com/TerserahGw/Aurelis-Lyra/releases) · [Source code](https://github.com/TerserahGw/levimusic-android)
 
-## Installation
-Choose **one** package: `.levipack` for LeviLauncher Android or `.mcmod` for compatible LeviMC package import. Do not install both. Back up settings, library and downloads before switching formats.
+## Experience Lyra
 
-Supported native profiles: 1.26.52, 1.26.60, 1.26.62.1, 1.26.66.1 and audited ARM64 1.26.70.3. Exact native binary compatibility still applies.
+- **Music:** discover tracks, save playlists and albums, listen offline and customize playback.
+- **Lyrics:** synchronized 3D Floating Lyrics, karaoke, romanization and customizable HUD styles.
+- **Atmosphere:** music-reactive aurora, stars, constellations, nebulae, meteors and visualizers.
+- **Cinematic:** optional music-aware Cinematic AFK View with adaptive camera shots, lyrics and transitions.
+- **Personalization:** Classic and Modern interfaces, visual presets and adaptive performance.
 
-## Source and license
-GPL-3.0. Corresponding source for each release is linked in its notes. Development, beta artifacts, bug reports and build instructions live in the [source repository](https://github.com/TerserahGw/levimusic-android). This repository is for Stable distribution and LeviMC metadata.
+See the [feature guide](https://github.com/TerserahGw/levimusic-android/blob/main/FEATURES.md) for details and the release notes for version-specific changes.
 
-Not affiliated with Mojang or Microsoft. Respect media rights and provider terms.
+## Get started
+
+| Package | Installation |
+| --- | --- |
+| `.levipack` | Import using a launcher supporting LeviPack |
+| `.mcmod` | Import using a compatible LeviMC package installer |
+
+Download and install **one** package only. Back up settings, playlists and downloads before switching formats or upgrading.
+
+## Compatibility
+
+Android ARM64. Supported native Minecraft profiles: 1.26.52, 1.26.60, 1.26.62.1, 1.26.66.1 and audited 1.26.70.3. Cinematic AFK View is experimental, off by default and restricted to the exact 1.26.70.3 profile. Native visual features depend on the matching game binary.
+
+## About this repository
+
+This is the official Stable distribution and catalog metadata repository. Development, beta builds and issue reports belong in the [source repository](https://github.com/TerserahGw/levimusic-android). Corresponding source for each release is linked in its notes.
+
+Formerly LeviMusic – Aurelis Online. Licensed under [GPLv3](LICENSE). Not affiliated with Mojang or Microsoft. Respect media rights and provider terms.
