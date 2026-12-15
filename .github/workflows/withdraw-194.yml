@@ -1,0 +1,45 @@
+name: Withdraw Aurelis Lyra 1.9.4
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/withdraw-194.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: stable-distribution
+  cancel-in-progress: false
+jobs:
+  withdraw:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      EXPECTED_RELEASE: '482878778'
+      EXPECTED_TAG_COMMIT: '2705da4e7f98cf88b187ef6d11c9d5a089bbf7cd'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Withdraw exact affected release and restore previous latest
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release view v1.9.3 --json tagName,isDraft,isPrerelease | jq -e '.tagName == "v1.9.3" and .isDraft == false and .isPrerelease == false'
+          ref="$(git ls-remote origin refs/tags/v1.9.4 'refs/tags/v1.9.4^{}')"
+          if [[ -n "$ref" ]]; then
+            actual="$(printf '%s\n' "$ref" | tail -1 | cut -f1)"
+            [[ "$actual" == "$EXPECTED_TAG_COMMIT" ]]
+          fi
+          if gh release view v1.9.4 --json tagName >/dev/null 2>&1; then
+            gh api "repos/$GH_REPO/releases/tags/v1.9.4" | jq -e --argjson id "$EXPECTED_RELEASE" '.id == $id'
+            gh release delete v1.9.4 --yes --cleanup-tag
+          elif [[ -n "$ref" ]]; then
+            git push origin :refs/tags/v1.9.4
+          fi
+          gh release edit v1.9.3 --latest
+          gh api "repos/$GH_REPO/releases/latest" | jq -e '.tag_name == "v1.9.3" and .draft == false'
+          [[ -z "$(git ls-remote origin refs/tags/v1.9.4)" ]]
+          if gh release view v1.9.4 >/dev/null 2>&1; then exit 1; fi

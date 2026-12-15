@@ -69,6 +69,9 @@ def get_metadata(tag):
 def main():
     src = api(f"repos/{SOURCE}/releases/latest")
     tag = src["tag_name"]
+    if tag == "v1.9.4":
+        print("v1.9.4 is withdrawn; refusing to mirror it")
+        return
     key = version_key(tag)
     if src["draft"] or src["prerelease"] or key is None:
         raise RuntimeError("Latest source release is not Stable")

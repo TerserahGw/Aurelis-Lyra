@@ -1,10 +1,10 @@
 format = 4
 id = "github.com/TerserahGw/Aurelis-Lyra"
-version = "1.9.4"
+version = "1.9.3"
 
 [info]
 name = "Aurelis Lyra"
-description = "An immersive music and visual experience for Minecraft Bedrock: an integrated music player, synchronized 3D lyrics, music-reactive skies, and cinematic camera effects."
+description = "An immersive music experience for Minecraft Bedrock featuring an integrated music player, synchronized 3D lyrics, ambient visuals, and cinematic camera effects."
 tags = ["utility", "visual", "audio", "music", "immersive", "hud", "cinematic"]
 logo = "https://raw.githubusercontent.com/TerserahGw/Aurelis-Lyra/v{{version}}/assets/icon.jpg"
 
