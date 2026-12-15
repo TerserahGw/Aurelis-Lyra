@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/publish-stable.yml'
       - 'scripts/publish_stable.py'
+      - 'README.md'
   schedule:
     - cron: '37 * * * *'
   workflow_dispatch:

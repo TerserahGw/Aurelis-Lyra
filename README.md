@@ -16,6 +16,15 @@ Bring music to your Minecraft Bedrock world with an integrated player, synchroni
 
 See the [feature guide](https://github.com/TerserahGw/levimusic-android/blob/main/FEATURES.md) for details and the release notes for version-specific changes.
 
+## 1.9.4 — Cosmos Update
+
+- Realistic Aurora with layered, music-reactive curtains and extensive customization; Classic Aurora remains available.
+- Catalog-based astronomical stars and constellations, optional Milky Way, and adjustable sky time and observer coordinates.
+- Redesigned world-space meteors and deep-space effects, with classic modes retained.
+- Improved aurora visibility from both sides and below, constellation line stability and high-speed environment continuity.
+
+[Full 1.9.4 release notes](https://github.com/TerserahGw/levimusic-android/releases/tag/v1.9.4)
+
 ## Get started
 
 | Package | Installation |
