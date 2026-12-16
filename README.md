@@ -6,11 +6,18 @@ Bring music to your Minecraft Bedrock world with an integrated player, synchroni
 
 [**Download the latest Stable release**](https://github.com/TerserahGw/Aurelis-Lyra/releases/latest) · [Release notes](https://github.com/TerserahGw/Aurelis-Lyra/releases) · [Source code](https://github.com/TerserahGw/levimusic-android)
 
-## Video Preview
+## Video Showcases
 
-[![Watch the Aurelis Lyra video preview](https://img.youtube.com/vi/0T9z0JAHjL4/hqdefault.jpg)](https://youtu.be/0T9z0JAHjL4)
+| Showcase 1 | Showcase 2 |
+| :---: | :---: |
+| [![Watch Aurelis Lyra showcase 1](https://img.youtube.com/vi/0T9z0JAHjL4/hqdefault.jpg)](https://youtu.be/0T9z0JAHjL4) | [![Watch Aurelis Lyra showcase 2](https://img.youtube.com/vi/68MnBbRXNbs/hqdefault.jpg)](https://youtu.be/68MnBbRXNbs) |
+| [Watch on YouTube](https://youtu.be/0T9z0JAHjL4) | [Watch on YouTube](https://youtu.be/68MnBbRXNbs) |
 
-[Watch on YouTube](https://youtu.be/0T9z0JAHjL4)
+## Screenshots
+
+| Music-reactive Environment | Cinematic 3D Floating Lyrics |
+| :---: | :---: |
+| ![Music-reactive environment and lyrics](assets/previews/music-reactive-environment.webp) | ![Cinematic view and 3D Floating Lyrics](assets/previews/cinematic-floating-lyrics.webp) |
 
 ## Experience Lyra
 
