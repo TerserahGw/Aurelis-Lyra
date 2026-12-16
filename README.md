@@ -6,6 +6,12 @@ Bring music to your Minecraft Bedrock world with an integrated player, synchroni
 
 [**Download the latest Stable release**](https://github.com/TerserahGw/Aurelis-Lyra/releases/latest) · [Release notes](https://github.com/TerserahGw/Aurelis-Lyra/releases) · [Source code](https://github.com/TerserahGw/levimusic-android)
 
+## Video Preview
+
+[![Watch the Aurelis Lyra video preview](https://img.youtube.com/vi/0T9z0JAHjL4/hqdefault.jpg)](https://youtu.be/0T9z0JAHjL4)
+
+[Watch on YouTube](https://youtu.be/0T9z0JAHjL4)
+
 ## Experience Lyra
 
 - **Music:** discover tracks, save playlists and albums, listen offline and customize playback.
