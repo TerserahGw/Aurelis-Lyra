@@ -1,6 +1,6 @@
 format = 4
 id = "github.com/TerserahGw/Aurelis-Lyra"
-version = "1.9.5"
+version = "1.9.6"
 
 [info]
 name = "Aurelis Lyra"
@@ -16,3 +16,4 @@ preserve = ["mods/Aurelis-Lyra/config/"]
 [[variants."".assets]]
 type = "mcmod"
 urls = ["https://github.com/TerserahGw/Aurelis-Lyra/releases/download/v{{version}}/Aurelis-Lyra-{{version}}-arm64-v8a.mcmod"]
+
