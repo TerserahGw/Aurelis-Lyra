@@ -29,6 +29,15 @@ Bring music to your Minecraft Bedrock world with an integrated player, synchroni
 
 See the [feature guide](https://github.com/TerserahGw/levimusic-android/blob/main/FEATURES.md) for details and the release notes for version-specific changes.
 
+## 1.9.6 Stable — Resonance Update
+
+- Modern UI Glass Evolution: Frosted Glass and Light Glass.
+- Resonance Engine, reworked celestial/living environments and 20 ground visualizer styles.
+- HD Holographic Now Playing and Expressive 3D Lyrics.
+- Improved Cinematic Director 2.0 (Experimental), universal keybinds and adaptive performance.
+
+[Full 1.9.6 release notes](https://github.com/TerserahGw/Aurelis-Lyra/releases/tag/v1.9.6)
+
 ## 1.9.5 Stable
 
 - Minecraft Bedrock 1.26.71.1 support, including Cinematic AFK View.
