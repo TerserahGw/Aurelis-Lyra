@@ -38,24 +38,6 @@ See the [feature guide](https://github.com/TerserahGw/levimusic-android/blob/mai
 
 [Full 1.9.6 release notes](https://github.com/TerserahGw/Aurelis-Lyra/releases/tag/v1.9.6)
 
-## 1.9.5 Stable
-
-- Minecraft Bedrock 1.26.71.1 support, including Cinematic AFK View.
-- Adaptive Modern UI defaults on supported devices.
-- Pixel-preserving Minecraft-style lyric glow, mixed-script lyric fixes, and rendering optimizations.
-
-[Full 1.9.5 release notes](https://github.com/TerserahGw/Aurelis-Lyra/releases/tag/v1.9.5)
-
-## 1.9.4 — Cosmos Update
-
-- Realistic Aurora with layered, music-reactive curtains and extensive customization; Classic Aurora remains available.
-- Astronomical Sky, constellations and optional Milky Way, with adjustable observer coordinates and sky time.
-- Reworked world-space meteors and Deep Space visuals.
-- Eight 3D Lyrics placement styles, live 25–400% Universal and Per Camera size controls, and simpler settings.
-- Improved visual stability, rendering consistency and performance. Cinematic AFK View retains independent controls.
-
-[Full 1.9.4 release notes](https://github.com/TerserahGw/levimusic-android/releases/tag/v1.9.4)
-
 ## Get started
 
 | Package | Installation |
