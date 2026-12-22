@@ -29,14 +29,15 @@ Bring music to your Minecraft Bedrock world with an integrated player, synchroni
 
 See the [feature guide](https://github.com/TerserahGw/levimusic-android/blob/main/FEATURES.md) for details and the release notes for version-specific changes.
 
-## 1.9.6 Stable — Resonance Update
+## 1.9.7 Stable — Environment Studio
 
-- Modern UI Glass Evolution: Frosted Glass and Light Glass.
-- Resonance Engine, reworked celestial/living environments and 20 ground visualizer styles.
-- HD Holographic Now Playing and Expressive 3D Lyrics.
-- Improved Cinematic Director 2.0 (Experimental), universal keybinds and adaptive performance.
+- Environment Visual Studio centralizes Aurora, celestial, atmosphere, ground and world-music visuals under Cosmetic.
+- Lightweight 2D previews, independent left/right scrolling, search/filtering and soft edge blur.
+- Aurora now has its own On/Off control for both Realistic and Classic modes.
+- Ambient, Frosted Glass and Light Glass styling now extends consistently into Environment Studio.
+- Improved Modern UI startup stability, migration safety and UI performance.
 
-[Full 1.9.6 release notes](https://github.com/TerserahGw/Aurelis-Lyra/releases/tag/v1.9.6)
+[Full 1.9.7 release notes](https://github.com/TerserahGw/Aurelis-Lyra/releases/tag/v1.9.7)
 
 ## Get started
 
