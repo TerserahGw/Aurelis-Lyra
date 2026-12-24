@@ -29,15 +29,16 @@ Bring music to your Minecraft Bedrock world with an integrated player, synchroni
 
 See the [feature guide](https://github.com/TerserahGw/levimusic-android/blob/main/FEATURES.md) for details and the release notes for version-specific changes.
 
-## 1.9.7 Stable — Environment Studio
+## 1.9.8 Stable
 
-- Environment Visual Studio centralizes Aurora, celestial, atmosphere, ground and world-music visuals under Cosmetic.
-- Lightweight 2D previews, independent left/right scrolling, search/filtering and soft edge blur.
-- Aurora now has its own On/Off control for both Realistic and Classic modes.
-- Ambient, Frosted Glass and Light Glass styling now extends consistently into Environment Studio.
-- Improved Modern UI startup stability, migration safety and UI performance.
+- Local Profiles with up to three separate libraries, histories and recommendations.
+- Context Mix, Moments capture cards, and weekly/monthly listening recaps.
+- Nine new Environments plus Environment Auto-Theme with Living Beat ambient response.
+- Cinematic AFK View on by default with breathing solid letterbox bars and a duration bar.
+- Improved Ultra visuals, Library, downloads, performance and loading across all quality levels.
+- Search, playback and playlist import run through the embedded engine with automatic retry.
 
-[Full 1.9.7 release notes](https://github.com/TerserahGw/Aurelis-Lyra/releases/tag/v1.9.7)
+[Full 1.9.8 release notes](https://github.com/TerserahGw/Aurelis-Lyra/releases/tag/v1.9.8)
 
 ## Get started
 
@@ -50,7 +51,7 @@ Download and install **one** package only. Back up settings, playlists and downl
 
 ## Compatibility
 
-Android ARM64. Supported native Minecraft profiles: 1.26.52, 1.26.60, 1.26.62.1, 1.26.66.1, and audited 1.26.70.3 and 1.26.71.1. Cinematic AFK View is experimental, off by default and restricted to the exact 1.26.70.3 and 1.26.71.1 profiles. Modern UI defaults adapt to device capability on supported profiles. Native visual features depend on the matching game binary.
+Android ARM64. Supported native Minecraft profiles: 1.26.52, 1.26.60, 1.26.62.1, 1.26.66.1, and audited 1.26.70.3 and 1.26.71.1. Cinematic AFK View is experimental, on by default and restricted to the exact 1.26.70.3 and 1.26.71.1 profiles. Modern UI defaults adapt to device capability on supported profiles. Native visual features depend on the matching game binary.
 
 ## About this repository
 
