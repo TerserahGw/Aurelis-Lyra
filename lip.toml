@@ -1,6 +1,8 @@
 format = 4
 id = "github.com/TerserahGw/Aurelis-Lyra"
-version = "1.9.8"
+version = "1.9.9"
+# Distribution/stable sync identity for LeviMC. The v{{version}}
+# release URLs resolve to the published 1.9.9 Stable release.
 
 [info]
 name = "Aurelis Lyra"
