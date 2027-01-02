@@ -29,16 +29,16 @@ Bring music to your Minecraft Bedrock world with an integrated player, synchroni
 
 See the [feature guide](https://github.com/TerserahGw/levimusic-android/blob/main/FEATURES.md) for details and the release notes for version-specific changes.
 
-## 1.9.9 Stable
+## 1.9.10 Stable
 
-- Special Environment for 31 fixed songs, each with a unique 3D world and dedicated Cinematic AFK view.
-- Sky Lyrics and Line placements, plus 3D Lyrics Studio with distance, size up to 600%, and spacing controls.
-- Redesigned Settings with left capsule navigation and inline search.
-- 12 interface languages with automatic detection and immediate switching.
-- Improved lyrics sources, including Unison word-synced lyrics and automatic fallback.
-- Morphing popups, animated Music Player lyric progress, and performance optimisation without reducing features, animation, visuals, or quality.
+- Reworked the 30 ordinary **Special Environments** as vast surrounding worlds, now off by default.
+- Added optional **Discord Rich Presence** in Settings > Advanced, off by default, with no account login.
+- Improved **physical keybinds** for menu-open and menu-closed use in Modern and Classic, with a Last key check.
+- Added **Classic interface languages** and a separate **3D Lyrics romanization** option.
+- Improved **karaoke lyrics**, the Music Player **duration bar**, interface responsiveness, and Library data.
+- Optimised performance without reducing features, animation, visuals, or quality.
 
-[Full 1.9.9 release notes](https://github.com/TerserahGw/Aurelis-Lyra/releases/tag/v1.9.9)
+[Full 1.9.10 release notes](https://github.com/TerserahGw/Aurelis-Lyra/releases/tag/v1.9.10)
 
 ## Get started
 
