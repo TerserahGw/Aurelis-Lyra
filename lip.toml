@@ -1,8 +1,8 @@
 format = 4
 id = "github.com/TerserahGw/Aurelis-Lyra"
-version = "1.9.9"
-# Distribution/stable sync identity for LeviMC. The v{{version}}
-# release URLs resolve to the published 1.9.9 Stable release.
+version = "1.9.10"
+# Distribution/stable sync identity for LeviMC: 1.9.10 Stable
+# (plain 1.9.10 in manifest/levimod/CMake).
 
 [info]
 name = "Aurelis Lyra"
